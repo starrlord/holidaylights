@@ -13,11 +13,44 @@ namespace HolidayLights.Tests.Bulbs;
 /// </summary>
 public sealed class BundledBulbGoldenTests
 {
+    /// <summary>The bulbs added in 6.0 (not in the 5.4 golden): drawn light bulbs for the top edge, with every slot filled.</summary>
+    private static readonly string[] ModernLightNames = ["ModernC7Lights", "ModernFairyLights", "ModernGlobeLights", "ModernMiniLights"];
+
+    /// <summary><see cref="ModernLightNames"/> as theory data.</summary>
+    public static TheoryData<string> ModernLights => new(ModernLightNames);
+
     [Fact]
-    public void Corpus_HasAll1501Files()
+    public void Corpus_HasAll1501FilesOf54_PlusTheModernLights()
     {
         Assert.Equal(1501, BulbGoldens.BulFiles.Count);
-        Assert.Equal(1501, Directory.EnumerateFiles(BulbGoldens.BundledBulbsFolder, "*.bul").Count());
+        Assert.Equal(1501 + ModernLightNames.Length, Directory.EnumerateFiles(BulbGoldens.BundledBulbsFolder, "*.bul").Count());
+    }
+
+    [Theory]
+    [MemberData(nameof(ModernLights))]
+    public void ModernLights_AreLockedLightBulbsInEverySlot(string name)
+    {
+        BulFile file = BulFile.Read(Path.Combine(BulbGoldens.BundledBulbsFolder, name + ".bul"));
+        Assert.False(file.IsDamaged, string.Join("; ", file.Problems));
+        Assert.True(file.Locked);
+        Assert.Contains("Light Bulbs", file.Categories);
+        IBulb bulb = AddOnBulbs.FromFile(file, "addon:" + name, BulbOrigin.BundledAddOn, name);
+
+        foreach (Side side in CellSlots.Sides)
+        {
+            int flavors = file.SideEntries[(int)side].Count(e => e >= 0);
+            Assert.InRange(flavors, 5, BulFile.MaxFlavors);
+            for (int flavor = 0; flavor < flavors; flavor++)
+            {
+                BulbAnimationInfo info = bulb.GetAnimation(side.ToSlot(), flavor);
+                Assert.Equal((BulbAnimationKind.LightBulb, 0), (info.Kind, info.LitFrame));
+            }
+        }
+
+        foreach (Corner corner in CellSlots.Corners)
+        {
+            Assert.Equal(BulbAnimationKind.LightBulb, bulb.GetAnimation(corner.ToSlot(), 0).Kind);
+        }
     }
 
     [Fact]

@@ -97,13 +97,13 @@ To learn more, read [The Taskbar Icon](#the-taskbar-icon) and [About Holiday Lig
 
 Holiday Lights places strings of holiday bulbs around the edges of your screen, with festive music playing in the background if you'd like it.
 
-The bulbs appear on your desktop wallpaper or on top of all other windows, so you'll feel the holiday spirit while you work on other things. You can choose from 1,550 different bulbs and 46 songs, and add your own.
+The bulbs appear on your desktop wallpaper or on top of all other windows, so you'll feel the holiday spirit while you work on other things. You can choose from 1,554 different bulbs and 46 songs, and add your own.
 
 When your computer is idle, Holiday Lights can also show a screen saver with your bulbs around falling snow or other animations.
 
 #### What's Inside
 
-- **Bulbs:** the 49 bulbs of Holiday Lights 5.4 and 1,501 add-on bulbs drawn by hundreds of artists. See [About Holiday Lights Bulbs](#about-holiday-lights-bulbs).
+- **Bulbs:** the 49 bulbs of Holiday Lights 5.4 and 1,505 add-on bulbs drawn by hundreds of artists. See [About Holiday Lights Bulbs](#about-holiday-lights-bulbs).
 - **Themes:** ready-made sets of bulbs, music and screen saver settings for every holiday, which can change by themselves on holidays. See [About Holiday Lights Themes](#about-holiday-lights-themes).
 - **Music Box:** 46 holiday songs that can play in the background. See [About Music](#about-music).
 - **Screen saver:** your bulbs around snow, balloons, leaves and more. See [About the Screen Saver](#about-the-screen-saver).
@@ -318,7 +318,7 @@ Welcome to Holiday Lights Modern Edition 6.0, rebuilt for Windows 11.
 #### A Few More Things
 
 - Undo and Redo on every Settings page, and a Cancel button that really puts everything back.
-- Eight new themes, from Autumn Harvest to Winter Wonderland.
+- Twelve new themes, from Autumn Harvest to Winter Wonderland, including four Modern light strings (C7, globe, mini and fairy lights) drawn for 6.0.
 - Try a bulb on in the preview before you use it, and keep your favorites one click away.
 - A wave of light runs around your screen when your lights come on.
 
@@ -332,12 +332,12 @@ If you used Holiday Lights 5.4 before, see [Coming from Holiday Lights 5.4](#com
 
 Holiday Lights places rows of "bulbs" around the edges of your screen. The bulbs are small pictures that flash on and off (or show other animations) on your desktop wallpaper while you work. You can also [set the bulbs to display on top of other windows](#displaying-bulbs-on-the-desktop-or-above-all-windows) so they'll never be covered up.
 
-You can choose from 1,550 different bulbs (and even [add your own](#adding-your-own-bulbs)), and you can mix and match up to six different kinds of bulbs on each edge of the screen, plus one bulb in each corner.
+You can choose from 1,554 different bulbs (and even [add your own](#adding-your-own-bulbs)), and you can mix and match up to six different kinds of bulbs on each edge of the screen, plus one bulb in each corner.
 
 #### Kinds of Bulbs
 
 - **Built-In Bulbs:** the 49 bulbs that came inside Holiday Lights 5.4, such as Standard Bulbs, Jolly Holly and Candy Canes.
-- **Add-On Bulbs:** 1,501 more bulbs drawn by hundreds of artists, all included.
+- **Add-On Bulbs:** 1,505 more bulbs drawn by hundreds of artists, all included.
 - **My Bulbs:** bulbs you add or make yourself.
 
 Some bulbs are light bulbs that switch on and off; with **Smooth Fading** they fade like real bulbs, and lit bulbs can [glow](#bulb-size-glow-and-the-classic-2003-look). Others are little animations, like carolers or spinning dreidels, and some are still pictures, like the sprigs of holly that suit the corners.
@@ -417,7 +417,7 @@ Press Tab to reach the boxes and use the arrow keys to move between them. Press 
 
 ### Finding Bulbs
 
-With 1,550 bulbs to choose from, the Bulb List on the Bulb Factory page helps you find the one you want.
+With 1,554 bulbs to choose from, the Bulb List on the Bulb Factory page helps you find the one you want.
 
 #### Searching
 
@@ -1061,7 +1061,7 @@ The Themes page shows every theme as a card with a picture of its bulbs, its fla
 
 - **My Themes**: themes you saved.
 - **Holiday Lights 5.4 Themes**: the 11 themes of 2003, from Blank Slate to Valentine's Day.
-- **New Themes**: 8 themes new in 6.0, such as Christmas Twinkle, Holiday Party and Winter Wonderland.
+- **New Themes**: 12 themes new in 6.0, such as Christmas Twinkle, Holiday Party, Winter Wonderland and the four Modern light strings across the top of the screen.
 
 **Current** marks the theme that matches your settings, **Changed** marks a built-in theme you replaced, and a date shows when Automatic themes use a theme.
 
@@ -1358,7 +1358,7 @@ All artwork and music are copyrighted by their authors and may not be used for o
 
 #### Add-On Bulb Artists
 
-The 1,501 add-on bulbs were drawn by 379 artists. Thank you, every one of you!
+The 1,505 add-on bulbs were drawn by 380 artists. Thank you, every one of you!
 
 **A**: Ahmed Saadoon Subhani (1); Alan (1); Alice Snyder (1); Amanda Harkins (1); amanda staub (2); An Vo (1); Andrea Bogaty (14); Andrea Marie Connors (1); Andrew Carr (1); Andy Jones (1); Andy Lam (1); Angela Gonyea (8); Angela Rice (1); Anne Margit Kemi (2); Ashwin Gopwani (1)
 
@@ -1392,7 +1392,7 @@ The 1,501 add-on bulbs were drawn by 379 artists. Thank you, every one of you!
 
 **R**: R and K Ross (5); Ramona Blackmon (3); Randy Buckspan (3); Rebecca Fung (1); Rebecca Yocum (1); Rhonda A Love (7); Rhonda Youst (1); Rich & Brenda Zambroski (2); RITA HOYLE (4); Rob Lasky (1); Rob Neyts (1); Robert Brower (2); Robert Dement Jr (1); Robert J. Harshman (4); Robert L Mathews (13); Robert Lasky (3); Robert M. Lasky, Jr (2); Robroy V. Langston (1); Robyn J. Henke (2); Rodell Family (3); Ron Lightfoot (2); Ronald Rae M. Yu (1); Ross Farquhar (1); RSL 2112 (8); Ruben Martinez (1); Russell Davis (2); Ruth Carpenter (2); Ruud Anninga (2); Ryan Sawyer (1); Ryan Thomas Ross (1)
 
-**S**: S.R. Farr (10); Sandi Fulmer (1); Sandra Mulvenna (2); Sandra Rath (1); Sara R. Farr (2); Scott (2); SCP2XG8-64/B (7); Sean Sabbage (1); Shannon & Shannon (1); Sharon L. Wolfe (6); Sheila Ullery (1); Sher Stavos (1); SheriBerry Graphics (2); Shur an twas created by a *tru* Irish Colleen!!! (1); Sin Man Yin (1); SNOUPI (1); Spencer Rauch (1); Stephen Chou (1); Steve Vella (1); Steve Wood (1); Suzette Gruel (1); SYLVIA ANTONIO (1); Sys Banana (12)
+**S**: S.R. Farr (10); Sandi Fulmer (1); Sandra Mulvenna (2); Sandra Rath (1); Sara R. Farr (2); Scott (2); SCP2XG8-64/B (7); Sean Sabbage (1); Shannon & Shannon (1); Sharon L. Wolfe (6); Sheila Ullery (1); Sher Stavos (1); SheriBerry Graphics (2); Shur an twas created by a *tru* Irish Colleen!!! (1); Sin Man Yin (1); SNOUPI (1); Spencer Rauch (1); StarrLord (4); Stephen Chou (1); Steve Vella (1); Steve Wood (1); Suzette Gruel (1); SYLVIA ANTONIO (1); Sys Banana (12)
 
 **T**: T Todaro (2); Tami Hofacker (1); Tami Pannone (1); Tammy Qualls (8); Tanner (1); Teddi E. Nowalski (1); teresa godeaux (8); Terry Woodard (14); The Anderson Family (2); The Quells (1); Theresa Bail (7); Thomas Craven (1); Thomas Mauro (1); ThreePts (2); Tiger Technologies (36); Tim Traas (2); Todd & Cindy Qualls (1); Todd G. Christopher (1); Tom Wiley (1); Tommy Parsons (2); Tony Helms Jr (2); TONYA BEADER (3); Tracy A Chambers (2); Trishia Hicks (1); Troy Hulen (1); Tyeise Green (1); Tyler Canning (1); Tyler Harden (2)
 

@@ -115,11 +115,11 @@ public sealed class ModelTests
     }
 
     [Fact]
-    public void ShippedThemeNames_Are19()
+    public void ShippedThemeNames_Are23()
     {
         Assert.Equal(11, ShippedThemeNames.Classic.Count);
-        Assert.Equal(8, ShippedThemeNames.New.Count);
-        Assert.Equal(19, ShippedThemeNames.Classic.Concat(ShippedThemeNames.New).Distinct().Count());
+        Assert.Equal(12, ShippedThemeNames.New.Count);
+        Assert.Equal(23, ShippedThemeNames.Classic.Concat(ShippedThemeNames.New).Distinct().Count());
     }
 
     [Fact]

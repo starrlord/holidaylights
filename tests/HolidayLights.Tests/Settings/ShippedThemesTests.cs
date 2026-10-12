@@ -1,4 +1,6 @@
 using System.Text.Json;
+using HolidayLights.Core.Bulbs;
+using HolidayLights.Core.Imaging;
 using HolidayLights.Core.Legacy;
 using HolidayLights.Core.Themes;
 using HolidayLights.Tests.Settings.Fakes;
@@ -6,7 +8,7 @@ using HolidayLights.Tests.Shared;
 
 namespace HolidayLights.Tests.Settings;
 
-/// <summary>The 19 shipped themes of PRODUCT-SPEC 7.2, including its build-time check of bulbs, songs, pictures and fonts.</summary>
+/// <summary>The 23 shipped themes of PRODUCT-SPEC 7.2, including its build-time check of bulbs, songs, pictures and fonts.</summary>
 public sealed class ShippedThemesTests
 {
     /// <summary>Fonts that ship with Windows 11 (the fonts the new themes may use).</summary>
@@ -16,9 +18,9 @@ public sealed class ShippedThemesTests
     };
 
     [Fact]
-    public void TheNineteenThemesAreEmbedded_ClassicThenNew()
+    public void TheTwentyThreeThemesAreEmbedded_ClassicThenNew()
     {
-        Assert.Equal(19, EmbeddedAssets.List("themes/").Count(a => a.EndsWith(".json", StringComparison.OrdinalIgnoreCase)));
+        Assert.Equal(23, EmbeddedAssets.List("themes/").Count(a => a.EndsWith(".json", StringComparison.OrdinalIgnoreCase)));
         Assert.Equal([.. ShippedThemeNames.Classic, .. ShippedThemeNames.New], ShippedThemes.All.Select(t => t.Name));
         Assert.All(ShippedThemes.All.Take(11), t => Assert.Equal(ShippedThemeKind.Classic, t.Shipped));
         Assert.All(ShippedThemes.All.Skip(11), t => Assert.Equal(ShippedThemeKind.New, t.Shipped));
@@ -62,6 +64,10 @@ public sealed class ShippedThemesTests
     [InlineData("Christmas Twinkle", "twinkle", 5, 31, "always", "Snow", "bundled:Santa Candle.BMP", "Merry Christmas!", "Segoe Script", 48, true)]
     [InlineData("Classic Lights", "flashTogether", 5, 5, "intermittently", "Balloons", "(None)", "", "Arial", 36, true)]
     [InlineData("Holiday Party", "danceToMusic", 3, 8, "always", "Balloons", "(None)", "Let's Celebrate!", "Arial Black", 48, false)]
+    [InlineData("Modern C7 Lights", "twinkle", 5, 31, "intermittently", "Baubles", "bundled:Santa Candle.BMP", "Merry Christmas!", "Segoe UI", 44, true)]
+    [InlineData("Modern Fairy Lights", "randomFlashing", 4, 31, "intermittently", "Snow Flakes", "(None)", "Merry & Bright", "Ink Free", 48, true)]
+    [InlineData("Modern Globe Lights", "slowGlow", 6, 31, "intermittently", "Snow", "bundled:Snowman.BMP", "Happy Holidays!", "Georgia", 42, false)]
+    [InlineData("Modern Mini Lights", "chaseAround", 4, 31, "intermittently", "Snow", "(None)", "Season's Greetings", "Segoe Script", 44, true)]
     [InlineData("Spring Garden", "slowGlow", 5, 3, "intermittently", "Balloons", "(None)", "Happy Spring!", "Comic Sans MS", 42, true)]
     [InlineData("Summer Nights", "twinkle", 7, 3, "intermittently", "Heavens Above", "(None)", "Enjoy the Summer Nights!", "Georgia", 42, false)]
     [InlineData("Winter Wonderland", "slowGlow", 6, 3, "intermittently", "Snow Flakes", "bundled:Snowman.BMP", "Let It Snow!", "Georgia", 42, false)]
@@ -119,6 +125,20 @@ public sealed class ShippedThemesTests
         Assert.Equal(["addon:Snowflakes4"], winter.Right);
         Assert.Equal(["builtin:snow-family"], winter.Bottom);
         Assert.Equal("addon:PastelSnowflakes", winter.BottomRight);
+
+        foreach ((string name, string bulb) in new[]
+        {
+            ("Modern C7 Lights", "addon:ModernC7Lights"), ("Modern Fairy Lights", "addon:ModernFairyLights"),
+            ("Modern Globe Lights", "addon:ModernGlobeLights"), ("Modern Mini Lights", "addon:ModernMiniLights"),
+        })
+        {
+            SlotAssignment modern = ShippedThemes.Find(name)!.Arrangement!;
+            Assert.Equal([bulb], modern.Top);
+            Assert.Empty(modern.Right);
+            Assert.Empty(modern.Bottom);
+            Assert.Empty(modern.Left);
+            Assert.All(CellSlots.Corners, c => Assert.Null(modern.GetCorner(c)));
+        }
     }
 
     [Fact]
@@ -168,8 +188,19 @@ public sealed class ShippedThemesTests
             else
             {
                 Assert.Equal(BulbOrigin.BundledAddOn, origin);
-                Assert.True(File.Exists(Path.Combine(TestPaths.ContentFolder, "Bulbs", key + ".bul")), $"{theme}: {key}.bul is not bundled");
-                JsonElement file = files[key];
+                string path = Path.Combine(TestPaths.ContentFolder, "Bulbs", key + ".bul");
+                Assert.True(File.Exists(path), $"{theme}: {key}.bul is not bundled");
+                if (!files.TryGetValue(key, out JsonElement file))
+                {
+                    // a bulb added after 5.4 is not in the golden: check the file itself
+                    BulFile bul = BulFile.Read(path);
+                    Assert.False(bul.IsDamaged, $"{theme}: {key} is damaged");
+                    int index = corner ? bul.CornerEntries[slot] : bul.SideEntries[slot][0];
+                    Assert.True(index >= 0 && bul.Entries[index].Size > 0, $"{theme}: {key} has no art for slot {slot}");
+                    Assert.NotEmpty(GifDecoder.DecodeClassic(bul.Entries[index].Gif.Span).Frames);
+                    return;
+                }
+
                 Assert.Equal(0, file.GetProperty("loaderErrors").GetArrayLength());
                 JsonElement slots = file.GetProperty("slots");
                 int entry = corner ? slots.GetProperty("corners")[slot].GetInt32() : slots.GetProperty("sides")[slot][0].GetInt32();

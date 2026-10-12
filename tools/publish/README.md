@@ -15,7 +15,7 @@ The script
   `HolidayLights.runtimeconfig.json` asks for no shared framework. It is not a single-file build: the installed screen
   saver `Holiday Lights.scr` is a copy of the small `HolidayLights.exe` launcher, which loads the same
   `HolidayLights.dll` and runtime from its own folder;
-* lays out `<output>\Holiday Lights <version>\`: the published program, `Content\` (1,501 bulbs, 46 songs, 11 pictures,
+* lays out `<output>\Holiday Lights <version>\`: the published program, `Content\` (1,505 bulbs, 46 songs, 11 pictures,
   checked) and `Assets\BulbDocument.ico`;
 * packs that folder into one file, `<output>\HolidayLights-<version>-Setup.exe`, with Inno Setup
   (`HolidayLights.iss`). `Get-InnoSetup.ps1` provides the compiler: a pinned Inno Setup, downloaded from its GitHub

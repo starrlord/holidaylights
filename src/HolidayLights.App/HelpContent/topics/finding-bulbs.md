@@ -1,6 +1,6 @@
 # Finding Bulbs
 
-With 1,550 bulbs to choose from, the Bulb List on the Bulb Factory page helps you find the one you want.
+With 1,554 bulbs to choose from, the Bulb List on the Bulb Factory page helps you find the one you want.
 
 ## Searching
 

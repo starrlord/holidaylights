@@ -36,7 +36,7 @@
     <PackageReference Include="VirtualizingWrapPanel" Version="2.5.4" />
   </ItemGroup>
 
-  <!-- Bundled content (content\README.md): the 1,501 add-on bulbs, 46 songs and 11 screen saver pictures, copied next to
+  <!-- Bundled content (content\README.md): the 1,505 add-on bulbs, 46 songs and 11 screen saver pictures, copied next to
        the exe as Content\Bulbs, Content\Music and Content\Pictures. -->
   <ItemGroup Label="Bundled content">
     <Content Include="..\..\content\Bulbs\*.bul" Link="Content\Bulbs\%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" />

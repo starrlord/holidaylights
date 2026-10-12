@@ -1,4 +1,4 @@
-Holiday Lights {{VERSION}} puts animated holiday lights around every monitor of your Windows PC: 1,550 bulbs, flash patterns that can dance to the Music Box, seasonal themes that change by themselves, and a screen saver.
+Holiday Lights {{VERSION}} puts animated holiday lights around every monitor of your Windows PC: 1,554 bulbs, flash patterns that can dance to the Music Box, seasonal themes that change by themselves, and a screen saver.
 
 ## Download and install
 

@@ -112,8 +112,8 @@ foreach ($run in @('new installation', 'installing over it')) {
     }
 
     $bulbs = @(Get-ChildItem -LiteralPath (Join-Path $program 'Content\Bulbs') -Filter '*.bul').Count
-    if ($bulbs -ne 1501) {
-        throw "The setup ($run) installed $bulbs bulbs instead of 1501."
+    if ($bulbs -ne 1505) {
+        throw "The setup ($run) installed $bulbs bulbs instead of 1505."
     }
 
     $marker = Get-Content -Raw -LiteralPath (Join-Path $program 'HolidayLights.install.json') | ConvertFrom-Json

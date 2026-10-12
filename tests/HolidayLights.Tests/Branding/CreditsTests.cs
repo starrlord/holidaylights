@@ -51,7 +51,7 @@ public sealed class CreditsTests
         IReadOnlyList<ArtistCredit> actual = Credits.Value.AddOnArtists;
 
         Assert.Equal(expected.Select(a => (a.Name, a.Count)), actual.Select(a => (a.Name, a.BulbCount)));
-        Assert.Equal(1501, actual.Sum(a => a.BulbCount));
+        Assert.Equal(1505, actual.Sum(a => a.BulbCount));
         Assert.InRange(actual.Count, 360, 420);
         Assert.All(actual, a => Assert.Empty(a.Bulbs));
     }

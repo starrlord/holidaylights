@@ -15,10 +15,10 @@ public sealed class BulbCatalogIndexTests
         await indexing.WaitAsync(TimeSpan.FromSeconds(30));
         Assert.Same(indexing, harness.Catalog.StartAsync());
 
-        Assert.Equal(1550, harness.Catalog.All.Count);
-        Assert.Equal(new BulbCatalogStatus(1501, 1501, true), harness.Catalog.Status);
+        Assert.Equal(1554, harness.Catalog.All.Count);
+        Assert.Equal(new BulbCatalogStatus(1505, 1505, true), harness.Catalog.Status);
         Assert.Empty(harness.Catalog.DamagedFiles);
-        Assert.Equal(Enumerable.Range(0, 1550), harness.Catalog.All.Select(b => b.OriginalOrder));
+        Assert.Equal(Enumerable.Range(0, 1554), harness.Catalog.All.Select(b => b.OriginalOrder));
         harness.WaitFor(BulbCatalogChange.IndexProgress);
     }
 
@@ -83,7 +83,7 @@ public sealed class BulbCatalogIndexTests
         harness.Start();
 
         Assert.True(File.Exists(harness.Paths.BulbIndexFile));
-        Assert.Contains(harness.Log.Entries, e => e.Message.Contains("(1501 from the cache)"));
+        Assert.Contains(harness.Log.Entries, e => e.Message.Contains("(1505 from the cache)"));
         Assert.Equal(first, harness.Catalog.All.Select(Describe));
     }
 

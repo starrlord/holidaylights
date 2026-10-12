@@ -27,7 +27,7 @@ All artwork and music are copyrighted by their authors and may not be used for o
 
 ## Add-On Bulb Artists
 
-The 1,501 add-on bulbs were drawn by 379 artists. Thank you, every one of you!
+The 1,505 add-on bulbs were drawn by 380 artists. Thank you, every one of you!
 
 **A**: Ahmed Saadoon Subhani (1); Alan (1); Alice Snyder (1); Amanda Harkins (1); amanda staub (2); An Vo (1); Andrea Bogaty (14); Andrea Marie Connors (1); Andrew Carr (1); Andy Jones (1); Andy Lam (1); Angela Gonyea (8); Angela Rice (1); Anne Margit Kemi (2); Ashwin Gopwani (1)
 
@@ -61,7 +61,7 @@ The 1,501 add-on bulbs were drawn by 379 artists. Thank you, every one of you!
 
 **R**: R and K Ross (5); Ramona Blackmon (3); Randy Buckspan (3); Rebecca Fung (1); Rebecca Yocum (1); Rhonda A Love (7); Rhonda Youst (1); Rich & Brenda Zambroski (2); RITA HOYLE (4); Rob Lasky (1); Rob Neyts (1); Robert Brower (2); Robert Dement Jr (1); Robert J. Harshman (4); Robert L Mathews (13); Robert Lasky (3); Robert M. Lasky, Jr (2); Robroy V. Langston (1); Robyn J. Henke (2); Rodell Family (3); Ron Lightfoot (2); Ronald Rae M. Yu (1); Ross Farquhar (1); RSL 2112 (8); Ruben Martinez (1); Russell Davis (2); Ruth Carpenter (2); Ruud Anninga (2); Ryan Sawyer (1); Ryan Thomas Ross (1)
 
-**S**: S.R. Farr (10); Sandi Fulmer (1); Sandra Mulvenna (2); Sandra Rath (1); Sara R. Farr (2); Scott (2); SCP2XG8-64/B (7); Sean Sabbage (1); Shannon & Shannon (1); Sharon L. Wolfe (6); Sheila Ullery (1); Sher Stavos (1); SheriBerry Graphics (2); Shur an twas created by a *tru* Irish Colleen!!! (1); Sin Man Yin (1); SNOUPI (1); Spencer Rauch (1); Stephen Chou (1); Steve Vella (1); Steve Wood (1); Suzette Gruel (1); SYLVIA ANTONIO (1); Sys Banana (12)
+**S**: S.R. Farr (10); Sandi Fulmer (1); Sandra Mulvenna (2); Sandra Rath (1); Sara R. Farr (2); Scott (2); SCP2XG8-64/B (7); Sean Sabbage (1); Shannon & Shannon (1); Sharon L. Wolfe (6); Sheila Ullery (1); Sher Stavos (1); SheriBerry Graphics (2); Shur an twas created by a *tru* Irish Colleen!!! (1); Sin Man Yin (1); SNOUPI (1); Spencer Rauch (1); StarrLord (4); Stephen Chou (1); Steve Vella (1); Steve Wood (1); Suzette Gruel (1); SYLVIA ANTONIO (1); Sys Banana (12)
 
 **T**: T Todaro (2); Tami Hofacker (1); Tami Pannone (1); Tammy Qualls (8); Tanner (1); Teddi E. Nowalski (1); teresa godeaux (8); Terry Woodard (14); The Anderson Family (2); The Quells (1); Theresa Bail (7); Thomas Craven (1); Thomas Mauro (1); ThreePts (2); Tiger Technologies (36); Tim Traas (2); Todd & Cindy Qualls (1); Todd G. Christopher (1); Tom Wiley (1); Tommy Parsons (2); Tony Helms Jr (2); TONYA BEADER (3); Tracy A Chambers (2); Trishia Hicks (1); Troy Hulen (1); Tyeise Green (1); Tyler Canning (1); Tyler Harden (2)
 

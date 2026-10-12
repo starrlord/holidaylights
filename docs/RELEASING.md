@@ -84,7 +84,7 @@ The release workflow stops, with a message that says what to change, when:
 * the tag is not `v<major>.<minor>.<patch>` with an optional `-<pre-release>` suffix;
 * `<Version>` in `Directory.Build.props` is not the tag without its `v`, or `<FileVersion>`/`<AssemblyVersion>` start
   with other numbers (a stale `app.manifest` version is only a warning);
-* a test fails, `publish.ps1` fails (it checks the bundled 1,501 bulbs, 46 songs and 11 pictures and the bundled
+* a test fails, `publish.ps1` fails (it checks the bundled 1,505 bulbs, 46 songs and 11 pictures and the bundled
   runtime), or installing the setup fails or leaves out the program, the screen saver, the runtime or the bulbs;
 * a release for the tag already exists, or (when run by hand from a branch) the tag already exists on another commit.
 

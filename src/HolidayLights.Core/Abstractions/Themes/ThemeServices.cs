@@ -6,7 +6,7 @@ namespace HolidayLights.Core.Abstractions;
 public sealed record ThemeFileProblem(string FilePath, string Reason);
 
 /// <summary>
-/// The theme files in <c>%APPDATA%\Holiday Lights\Themes</c> plus the embedded originals of the 19 shipped themes
+/// The theme files in <c>%APPDATA%\Holiday Lights\Themes</c> plus the embedded originals of the 23 shipped themes
 /// (PRODUCT-SPEC 6.4). Implemented by core-settings. UI thread for mutations; <see cref="Changed"/> is raised on the
 /// calling thread.
 /// </summary>
@@ -18,13 +18,13 @@ public interface IThemeLibrary
     /// <summary>Theme files that could not be read.</summary>
     IReadOnlyList<ThemeFileProblem> Problems { get; }
 
-    /// <summary>The embedded originals of the 11 classic and 8 new themes (for Restore and the "Changed" badge).</summary>
+    /// <summary>The embedded originals of the 11 classic and 12 new themes (for Restore and the "Changed" badge).</summary>
     IReadOnlyList<ThemeDefinition> ShippedOriginals { get; }
 
     /// <summary>Raised after themes were saved, deleted, renamed, restored or reloaded.</summary>
     event EventHandler? Changed;
 
-    /// <summary>Reads the folder (and on first run, before the folder exists, seeds the 19 shipped themes into it).</summary>
+    /// <summary>Reads the folder (and on first run, before the folder exists, seeds the 23 shipped themes into it).</summary>
     void Load();
 
     /// <summary>Finds a theme by name (case-insensitive).</summary>

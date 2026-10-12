@@ -45,7 +45,7 @@ public sealed class RealLights : IDisposable
     /// <summary>The flash engine.</summary>
     public IFlashEngine Flash { get; } = new FlashEngine();
 
-    /// <summary>The 19 shipped themes.</summary>
+    /// <summary>The 23 shipped themes.</summary>
     public IReadOnlyList<ThemeDefinition> Themes { get; }
 
     /// <summary>A shipped theme by name.</summary>

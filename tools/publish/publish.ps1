@@ -7,7 +7,7 @@
 
         <output>\Holiday Lights <version>\
             HolidayLights.exe, HolidayLights.dll and its libraries, with the .NET runtime (self-contained)
-            Content\Bulbs (1,501 .bul), Content\Music (46 songs), Content\Pictures (11 pictures)
+            Content\Bulbs (1,505 .bul), Content\Music (46 songs), Content\Pictures (11 pictures)
             Assets\BulbDocument.ico
 
     and packs it into one file with Inno Setup (tools/publish/HolidayLights.iss):
@@ -91,7 +91,7 @@ $counts = @{
     Music = (Get-ChildItem -LiteralPath (Join-Path $dist 'Content\Music') -Filter '*.mid').Count
     Pictures = (Get-ChildItem -LiteralPath (Join-Path $dist 'Content\Pictures') -Filter '*.bmp').Count
 }
-if ($counts.Bulbs -ne 1501 -or $counts.Music -ne 46 -or $counts.Pictures -ne 11) {
+if ($counts.Bulbs -ne 1505 -or $counts.Music -ne 46 -or $counts.Pictures -ne 11) {
     throw "Unexpected bundled content: $($counts.Bulbs) bulbs, $($counts.Music) songs, $($counts.Pictures) pictures."
 }
 

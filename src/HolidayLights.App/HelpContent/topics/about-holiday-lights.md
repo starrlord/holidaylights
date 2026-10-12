@@ -2,13 +2,13 @@
 
 Holiday Lights places strings of holiday bulbs around the edges of your screen, with festive music playing in the background if you'd like it.
 
-The bulbs appear on your desktop wallpaper or on top of all other windows, so you'll feel the holiday spirit while you work on other things. You can choose from 1,550 different bulbs and 46 songs, and add your own.
+The bulbs appear on your desktop wallpaper or on top of all other windows, so you'll feel the holiday spirit while you work on other things. You can choose from 1,554 different bulbs and 46 songs, and add your own.
 
 When your computer is idle, Holiday Lights can also show a screen saver with your bulbs around falling snow or other animations.
 
 ## What's Inside
 
-- **Bulbs:** the 49 bulbs of Holiday Lights 5.4 and 1,501 add-on bulbs drawn by hundreds of artists. See [About Holiday Lights Bulbs](topic:about-bulbs).
+- **Bulbs:** the 49 bulbs of Holiday Lights 5.4 and 1,505 add-on bulbs drawn by hundreds of artists. See [About Holiday Lights Bulbs](topic:about-bulbs).
 - **Themes:** ready-made sets of bulbs, music and screen saver settings for every holiday, which can change by themselves on holidays. See [About Holiday Lights Themes](topic:about-themes).
 - **Music Box:** 46 holiday songs that can play in the background. See [About Music](topic:about-music).
 - **Screen saver:** your bulbs around snow, balloons, leaves and more. See [About the Screen Saver](topic:about-screen-saver).

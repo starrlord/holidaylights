@@ -3,14 +3,14 @@ using HolidayLights.Core.Settings;
 namespace HolidayLights.Core.Themes;
 
 /// <summary>
-/// Theme files in <see cref="DataPaths.ThemesFolder"/> plus the 19 embedded shipped originals (<c>assets/themes</c>,
+/// Theme files in <see cref="DataPaths.ThemesFolder"/> plus the 23 embedded shipped originals (<c>assets/themes</c>,
 /// PRODUCT-SPEC 6.4, 7.2). See <see cref="IThemeLibrary"/>. Owner: core-settings.
 /// </summary>
 /// <remarks>
 /// <para>Queries read an immutable snapshot and are safe on any thread; mutations are serialized and raise
 /// <see cref="Changed"/> on the calling thread. Files are written atomically and deleted themes go to the holding
 /// folder, so Undo and Cancel can bring them back.</para>
-/// <para>A theme is a shipped theme when its name is one of the 19 shipped names (<see cref="ThemeDefinition.Shipped"/> is
+/// <para>A theme is a shipped theme when its name is one of the 23 shipped names (<see cref="ThemeDefinition.Shipped"/> is
 /// kept in step with the name): replacing "Halloween" with your own values keeps it in the 5.4 group with a "Changed"
 /// badge, as 5.4 let you replace its installer themes.</para>
 /// </remarks>

@@ -13,7 +13,7 @@ They glow, they flash, they dance to the music, they change with the seasons, an
 ![Windows 11, 64-bit](https://img.shields.io/badge/Windows%2011-64--bit-0078D4)
 ![Free and open source: MIT License](https://img.shields.io/badge/license-MIT-2EA043)
 ![Works offline](https://img.shields.io/badge/works-100%25%20offline-8957E5)
-![1,550 bulbs](https://img.shields.io/badge/bulbs-1%2C550-D93F0B)
+![1,554 bulbs](https://img.shields.io/badge/bulbs-1%2C554-D93F0B)
 
 <br>
 
@@ -75,9 +75,10 @@ Lights wraps your whole desk in one wreath, with no bulbs across the seam betwee
 
 ### Themes that follow the calendar
 
-Nineteen themes are included: the eleven classics from 2003 (Christmas 1, Christmas 2, Halloween, Thanksgiving,
-Valentine's Day, Easter Eggs, St. Patrick's Day, July 4th, New Year, Chanukah and Blank Slate) and eight new ones such
-as **Winter Wonderland**, **Christmas Twinkle**, **Bubble Lights** and **Holiday Party**. A theme sets the bulbs, the flash
+Twenty-three themes are included: the eleven classics from 2003 (Christmas 1, Christmas 2, Halloween, Thanksgiving,
+Valentine's Day, Easter Eggs, St. Patrick's Day, July 4th, New Year, Chanukah and Blank Slate) and twelve new ones such
+as **Winter Wonderland**, **Christmas Twinkle**, **Bubble Lights**, **Holiday Party** and four **Modern** light strings
+(C7, globe, mini and fairy lights) across the top of the screen. A theme sets the bulbs, the flash
 pattern, the songs and the screen saver all at once. With **automatic themes** turned on (the default), Halloween
 lights appear on October 1, Thanksgiving's in November and Christmas lights the day after Thanksgiving, all by
 themselves. When the theme changes, the new lights power up with a wave that runs around the screen.
@@ -92,10 +93,11 @@ themselves. When the theme changes, the new lights power up with a wave that run
 <br><sub>The <b>Halloween</b> theme, which the holiday calendar turns on from October 1 to October 31.</sub>
 </div>
 
-### 1,550 bulbs to choose from
+### 1,554 bulbs to choose from
 
 Every bulb from the original is here: the 49 built-in bulbs and the 1,501 add-on bulbs drawn by 379 artists, from
-classic Christmas bulbs and candy canes to snowmen, pumpkins, hearts, shamrocks and Easter eggs. Search them, filter them by
+classic Christmas bulbs and candy canes to snowmen, pumpkins, hearts, shamrocks and Easter eggs. Four new light strings
+(Modern C7, Globe, Mini and Fairy Lights) were drawn for Holiday Lights 6. Search them, filter them by
 category, mark your favorites, and try a bulb on in the preview before you use it.
 
 <div align="center">
@@ -223,8 +225,8 @@ Make your own bulbs from GIF animations, give them flavors (alternative pictures
 
 **Lights**
 
-* 1,550 bulbs: the 49 built-in bulbs and 1,501 add-on bulbs from Holiday Lights 5.4, plus any `.bul` files or GIF
-  animations you add.
+* 1,554 bulbs: the 49 built-in bulbs and 1,501 add-on bulbs from Holiday Lights 5.4, four new Modern light strings,
+  plus any `.bul` files or GIF animations you add.
 * Four edges with up to six bulbs each and four corner bulbs; one arrangement for all of your displays.
 * 11 flash patterns, 9 speeds, smooth fading, and glow (Off, Soft or Bright). Looks: **Modern Glow** (default),
   **Bright Glow**, **Classic 2003** and Custom. Four bulb sizes.
@@ -234,7 +236,7 @@ Make your own bulbs from GIF animations, give them flavors (alternative pictures
 
 **Themes**
 
-* 19 themes, your own saved themes, and Recent Settings that keeps your last five setups.
+* 23 themes, your own saved themes, and Recent Settings that keeps your last five setups.
 * Automatic themes on holidays (New Year, Valentine's Day, St. Patrick's Day, Easter, July 4th, Halloween,
   Thanksgiving, Christmas, plus Chanukah if you check it), with **Classic Lights** between holidays and dates that
   follow your region.

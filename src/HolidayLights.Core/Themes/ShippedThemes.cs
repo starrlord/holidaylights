@@ -3,7 +3,7 @@ using System.Text;
 namespace HolidayLights.Core.Themes;
 
 /// <summary>
-/// The 19 shipped themes embedded from <c>assets/themes</c> (PRODUCT-SPEC 6.4.3, 7.2): the originals behind "Restore
+/// The 23 shipped themes embedded from <c>assets/themes</c> (PRODUCT-SPEC 6.4.3, 7.2): the originals behind "Restore
 /// Built-In Themes", "Restore Original" and the "Changed" badge, and the seed of a new themes folder.
 /// </summary>
 internal static class ShippedThemes
@@ -12,7 +12,7 @@ internal static class ShippedThemes
 
     private static readonly Lazy<IReadOnlyList<ThemeDefinition>> Originals = new(LoadOriginals);
 
-    /// <summary>The originals: the 11 classic themes A-Z, then the 8 new themes A-Z.</summary>
+    /// <summary>The originals: the 11 classic themes A-Z, then the 12 new themes A-Z.</summary>
     public static IReadOnlyList<ThemeDefinition> All => Originals.Value;
 
     /// <summary>Finds the original of a shipped theme.</summary>

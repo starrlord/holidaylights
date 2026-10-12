@@ -19,7 +19,7 @@ The Themes page shows every theme as a card with a picture of its bulbs, its fla
 
 - **My Themes**: themes you saved.
 - **Holiday Lights 5.4 Themes**: the 11 themes of 2003, from Blank Slate to Valentine's Day.
-- **New Themes**: 8 themes new in 6.0, such as Christmas Twinkle, Holiday Party and Winter Wonderland.
+- **New Themes**: 12 themes new in 6.0, such as Christmas Twinkle, Holiday Party, Winter Wonderland and the four Modern light strings across the top of the screen.
 
 **Current** marks the theme that matches your settings, **Changed** marks a built-in theme you replaced, and a date shows when Automatic themes use a theme.
 

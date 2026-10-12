@@ -21,13 +21,13 @@ public sealed class ThemeLibraryTests : IDisposable
     public void Dispose() => root.Dispose();
 
     [Fact]
-    public void Load_FirstRun_SeedsTheNineteenShippedThemes_SortedAToZ()
+    public void Load_FirstRun_SeedsTheTwentyThreeShippedThemes_SortedAToZ()
     {
         library.Load();
 
-        Assert.Equal(19, Directory.EnumerateFiles(root.Paths.ThemesFolder, "*.json").Count());
+        Assert.Equal(23, Directory.EnumerateFiles(root.Paths.ThemesFolder, "*.json").Count());
         Assert.Equal(library.Themes.Select(t => t.Name).Order(StringComparer.CurrentCultureIgnoreCase), library.Themes.Select(t => t.Name));
-        Assert.Equal(19, library.ShippedOriginals.Count);
+        Assert.Equal(23, library.ShippedOriginals.Count);
         Assert.Empty(library.Problems);
         Assert.Empty(library.GetMissingOrChangedShipped());
         Assert.All(library.Themes, t => Assert.False(library.IsChangedFromOriginal(t)));
@@ -43,7 +43,7 @@ public sealed class ThemeLibraryTests : IDisposable
         library.Load();
 
         Assert.Empty(library.Themes);
-        Assert.Equal(19, library.GetMissingOrChangedShipped().Count);
+        Assert.Equal(23, library.GetMissingOrChangedShipped().Count);
     }
 
     [Fact]
@@ -60,7 +60,7 @@ public sealed class ThemeLibraryTests : IDisposable
         var reloaded = new ThemeLibrary(root.Paths, holding, log);
         reloaded.Load();
         Assert.Equal(FlashPatternId.BulbChase, reloaded.Find("Grandma's Lights")!.Flash!.Pattern);
-        Assert.Equal(20, reloaded.Themes.Count);
+        Assert.Equal(24, reloaded.Themes.Count);
     }
 
     [Fact]
@@ -74,8 +74,8 @@ public sealed class ThemeLibraryTests : IDisposable
         Assert.Equal("Halloween", replaced.Name);
         Assert.Equal(ShippedThemeKind.Classic, replaced.Shipped);
         Assert.Equal(FlashPatternId.Twinkle, replaced.Flash!.Pattern);
-        Assert.Equal(19, library.Themes.Count);
-        Assert.Equal(19, Directory.EnumerateFiles(root.Paths.ThemesFolder).Count());
+        Assert.Equal(23, library.Themes.Count);
+        Assert.Equal(23, Directory.EnumerateFiles(root.Paths.ThemesFolder).Count());
         Assert.True(library.IsChangedFromOriginal(replaced));
         Assert.Equal(["Halloween"], library.GetMissingOrChangedShipped().Select(t => t.Name));
     }
@@ -151,7 +151,7 @@ public sealed class ThemeLibraryTests : IDisposable
         library.Rename("Halloween", "HALLOWEEN");
 
         Assert.Equal("HALLOWEEN", library.Find("halloween")!.Name);
-        Assert.Equal(19, Directory.EnumerateFiles(root.Paths.ThemesFolder).Count());
+        Assert.Equal(23, Directory.EnumerateFiles(root.Paths.ThemesFolder).Count());
     }
 
     [Fact]

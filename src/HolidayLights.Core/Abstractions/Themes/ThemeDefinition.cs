@@ -10,7 +10,7 @@ public enum ShippedThemeKind
     [JsonStringEnumMemberName("classic")]
     Classic,
 
-    /// <summary>One of the 8 themes new in 6.0 ("New Themes").</summary>
+    /// <summary>One of the 12 themes new in 6.0 ("New Themes").</summary>
     [JsonStringEnumMemberName("new")]
     New,
 }
@@ -95,7 +95,7 @@ public sealed record ThemeDefinition
     public ThemeSaver? Saver { get; set; }
 }
 
-/// <summary>Names of the 19 shipped themes (PRODUCT-SPEC 7.2), exactly as shown.</summary>
+/// <summary>Names of the 23 shipped themes (PRODUCT-SPEC 7.2), exactly as shown.</summary>
 public static class ShippedThemeNames
 {
     /// <summary>"Blank Slate".</summary>
@@ -146,6 +146,18 @@ public static class ShippedThemeNames
     /// <summary>"Holiday Party".</summary>
     public const string HolidayParty = "Holiday Party";
 
+    /// <summary>"Modern C7 Lights".</summary>
+    public const string ModernC7Lights = "Modern C7 Lights";
+
+    /// <summary>"Modern Fairy Lights".</summary>
+    public const string ModernFairyLights = "Modern Fairy Lights";
+
+    /// <summary>"Modern Globe Lights".</summary>
+    public const string ModernGlobeLights = "Modern Globe Lights";
+
+    /// <summary>"Modern Mini Lights".</summary>
+    public const string ModernMiniLights = "Modern Mini Lights";
+
     /// <summary>"Spring Garden".</summary>
     public const string SpringGarden = "Spring Garden";
 
@@ -159,7 +171,10 @@ public static class ShippedThemeNames
     public static IReadOnlyList<string> Classic { get; } =
         [BlankSlate, Chanukah, Christmas1, Christmas2, EasterEggs, Halloween, July4th, NewYear, StPatricksDay, Thanksgiving, ValentinesDay];
 
-    /// <summary>The 8 new themes, A-Z.</summary>
+    /// <summary>The 12 new themes, A-Z.</summary>
     public static IReadOnlyList<string> New { get; } =
-        [AutumnHarvest, BubbleLights, ChristmasTwinkle, ClassicLights, HolidayParty, SpringGarden, SummerNights, WinterWonderland];
+    [
+        AutumnHarvest, BubbleLights, ChristmasTwinkle, ClassicLights, HolidayParty, ModernC7Lights, ModernFairyLights, ModernGlobeLights,
+        ModernMiniLights, SpringGarden, SummerNights, WinterWonderland,
+    ];
 }

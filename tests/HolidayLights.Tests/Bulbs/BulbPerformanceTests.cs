@@ -25,7 +25,7 @@ public sealed class BulbPerformanceTests
         harness.Start();
         TimeSpan warm = clock.Elapsed;
 
-        Assert.Equal(1550, harness.Catalog.All.Count);
+        Assert.Equal(1554, harness.Catalog.All.Count);
         Assert.True(cold < PerformanceBudget.Of(TimeSpan.FromSeconds(1.5)), $"Indexing without a cache took {cold.TotalMilliseconds:F0} ms.");
         Assert.True(warm < PerformanceBudget.Of(TimeSpan.FromSeconds(1)), $"Indexing from the cache took {warm.TotalMilliseconds:F0} ms.");
     }

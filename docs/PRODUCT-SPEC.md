@@ -552,7 +552,7 @@ reason given), **Fixed** (a 5.4 bug), **Revived** (dead 5.4 code made useful), *
 | 91 | Save Theme (THEMESAVE: 63 characters, pre-filled with the last name, "Replace Theme?") | Kept | 3.6.3 | Same texts. |
 | 92 | Load Theme (THEMELOAD: list, Delete, "Remove This Theme?") | Improved | Themes page (3.6) | Cards with previews; delete is undoable. |
 | 93 | Theme contents: exactly 13 values | Kept | 6.4.1 | |
-| 94 | 11 installer themes | Kept | 6.4.3 | Exact names and values; 8 new themes added. |
+| 94 | 11 installer themes | Kept | 6.4.3 | Exact names and values; 12 new themes added. |
 | 95 | Loading deleted values the theme lacked | Fixed | 6.4.2 | A missing value gets its default. |
 | 96 | Theme names containing "\" created nested keys | Retired | - | 2.7 #16. |
 | **About, help, files** | | | | |
@@ -1522,7 +1522,7 @@ the last loaded or saved theme name, all selected (5.4). 1-63 characters after t
 
 #### 3.6.5 Restore Built-In Themes dialog
 
-Lists the shipped themes (11 classic + 8 new) that are missing or differ from the original, each with a check box
+Lists the shipped themes (11 classic + 12 new) that are missing or differ from the original, each with a check box
 (all checked): "Bring back these themes as they were originally:". [Restore] [Cancel]. Restoring overwrites
 same-named themes (one undo step). Also reachable from General > Reset and Uninstall.
 
@@ -2485,7 +2485,7 @@ family case-insensitively).
 
 #### 6.4.3 Shipped themes
 
-19 themes: the 11 classic installer themes exactly as stored by the 5.4 installer and 8 new ones (7.2). They are
+23 themes: the 11 classic installer themes exactly as stored by the 5.4 installer and 12 new ones (7.2). They are
 seeded into the themes folder on first run and behave like 5.4's registry themes (replaceable, renamable,
 deletable); the originals are embedded for "Restore Built-In Themes", "Restore Original" and the "Changed" badge.
 
@@ -2788,7 +2788,7 @@ sizes are |lfHeight| x 72 / 96. Bulb names are built-in bulbs ("16"/"32" = the 1
 Fonts not installed on most PCs (Footlight MT Light, Lucida Handwriting, Creepy, Georgia Ref, Figaro MT, Mistral) use
 the look-alikes of 6.2.3 and are labeled in the Font picker.
 
-**The 8 new themes** (built only from bulbs that exist - built-in bulbs and verified bundled add-on file stems,
+**The 12 new themes** (built only from bulbs that exist - built-in bulbs and verified bundled add-on file stems,
 `addon:` - and fonts that ship with Windows 11; background black unless stated):
 
 | Theme | Top / Right / Bottom / Left | Corners | Pattern, interval | Songs; play mode | Screen saver: animation, style, picture, message, font, color |
@@ -2798,6 +2798,10 @@ the look-alikes of 6.2.3 and are labeled in the Font picker.
 | Christmas Twinkle | Standard Bulbs on all four edges | Jolly Holly x4 | Twinkle, 5 | the 31 Christmas songs; Always | Snow, -, Santa Candle Center, "Merry Christmas!", Segoe Script 48 Bold, #FF0000 |
 | Classic Lights (the default between holidays) | Standard Bulbs on all four edges | Standard Bulbs x4 | Flash Together, 5 | Bicycle Built for Two, Clementine, Danny Boy, Greensleeves, Yankee Doodle Dandy; Intermittently | Balloons, -, (None), "", Arial 36 Bold, #FF0000 |
 | Holiday Party | `addon:StarlightBulbs` / `addon:ShinyBulbs` / `addon:SparklieBulbs2` / `addon:ShinyBulbs` | Party Hats x4 | Dance to the Music, 3 | Deck the Halls (Reggae), Jingle Bells (Reggae), We Wish You a Merry Christmas (Reggae), God Rest Ye Merry Gentlemen (Reggae), Joy of Man's Desire (Reggae), O Christmas Tree (Swing), Auld Lang Syne (Swing), Hava Nagilah; Always | Balloons, -, (None), "Let's Celebrate!", Arial Black 48, #F4B942; background #0B1530 |
+| Modern C7 Lights | `addon:ModernC7Lights` / empty / empty / empty | none | Twinkle, 5 | the 31 Christmas songs; Intermittently | Baubles, Bounce Off Sides, Santa Candle Center, "Merry Christmas!", Segoe UI 44 Bold, #FFD27A |
+| Modern Fairy Lights | `addon:ModernFairyLights` / empty / empty / empty | none | Random Flashing, 4 | the 31 Christmas songs; Intermittently | Snow Flakes, Bounce Off Sides, (None), "Merry & Bright", Ink Free 48 Bold, #F7B2FF |
+| Modern Globe Lights | `addon:ModernGlobeLights` / empty / empty / empty | none | Slow Glow, 6 | the 31 Christmas songs; Intermittently | Snow, Bounce Off Sides, Snowman Center, "Happy Holidays!", Georgia 42 Italic, #FFFFFF |
+| Modern Mini Lights | `addon:ModernMiniLights` / empty / empty / empty | none | Chase Around the Screen, 4 | the 31 Christmas songs; Intermittently | Snow, Bounce Off Sides, (None), "Season's Greetings", Segoe Script 44 Bold, #CFE8FF |
 | Spring Garden | `addon:SpringFlowerLights` / `addon:SpringFlowerLights` / Spring Flowers / `addon:SpringFlowerLights` | Spring Flowers x4 | Slow Glow, 5 | Bicycle Built for Two, Clementine, Greensleeves; Intermittently | Balloons, -, (None), "Happy Spring!", Comic Sans MS 42 Bold, #8BC34A; background #1D3466 |
 | Summer Nights | Paper Lanterns on all four edges | Moon x4 | Twinkle, 7 | Bicycle Built for Two, Clementine, Danny Boy; Intermittently | Heavens Above, Attraction, (None), "Enjoy the Summer Nights!", Georgia 42 Italic, #F4B942; background #0B1530 |
 | Winter Wonderland | `addon:IcicleLights` / `addon:Snowflakes4` / Snow Family / `addon:Snowflakes4` | `addon:PastelSnowflakes` x4 | Slow Glow, 6 | Greensleeves, Joy of Man's Desire, Danny Boy; Intermittently | Snow Flakes, -, Snowman Center, "Let It Snow!", Georgia 42 Italic, #CFE8FF |
@@ -2823,7 +2827,7 @@ experience; P2 = completes 6.0. **Every row is required for the 6.0 release.**
 | P1 | Look presets, glow, smooth fading, flash limit, reduced-motion and High Contrast rules; power-up wave and theme transition | 4.3-4.5, 5.5.3, 5.8, 5.9 |
 | P1 | New patterns Twinkle and Chase Around the Screen (discrete; on the opacity-animation model) | 5.7 |
 | P1 | First run: Welcome card in all variants, notifications, snackbars, InfoBars, on-screen pill | 2.5, 3.11, 3.12 |
-| P1 | Themes page: cards, Save Theme, Restore Built-In Themes, Recent Settings, 19 shipped themes, Automatic themes with the region rules, Theme Calendar dialog | 3.6, 5.11, 6.4, 7.2 |
+| P1 | Themes page: cards, Save Theme, Restore Built-In Themes, Recent Settings, 23 shipped themes, Automatic themes with the region rules, Theme Calendar dialog | 3.6, 5.11, 6.4, 7.2 |
 | P1 | Music Box page and engine: own MIDI sequencer, NAudio, Play Holiday Music, modes, shuffle bag, volume, MIDI output, song list with credits and chips, problems | 3.4, 6.1 |
 | P1 | Screen Saver page and `/s /p /c`: all modules and styles, every display, Smooth Motion, live preview, status card and the only-on-request install, Color dialog, font picker | 3.5, 3.8.3, 6.2 |
 | P1 | General page; hot keys with the recorder, AltGr check and pill | 3.7, 3.8.2, 6.6.4 |
@@ -2868,7 +2872,7 @@ installer better); per-bulb "standard GIF" decoding (PO decision 3).
    5.4 screen saver; October 8): within 2 s warm (6 s cold) both monitors show complete Halloween frames at scale
    1.5, behind the desktop icons, each framed to its work area above its 72 px taskbar; no sound; the Welcome card
    says "Welcome back!" with "Use My 2003 Lights" and the screen saver "Fix It"; Themes lists the 11 classic themes
-   once each and the 8 new ones.
+   once each and the 12 new ones.
 2. **"Use My 2003 Lights"** on that PC: Christmas 1 bulbs (Standard Bulbs; Standard Bulbs + Snow Family; Snow
    Family + Jolly Holly; Jolly Holly corners) at 48 px, Flash Together every 300 ms; screen saver Snow, Santa Candle,
    "Happy Holidays!"; Automatic themes off; the first song starts when the card closes.

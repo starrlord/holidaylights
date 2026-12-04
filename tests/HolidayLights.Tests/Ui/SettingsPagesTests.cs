@@ -44,6 +44,37 @@ public sealed class SettingsPagesTests(UiThread ui)
     }
 
     [Fact]
+    public void HomeThemes_AreSevenDifferentThemesOnEveryDay() => ui.Run(() =>
+    {
+        using var services = new UiTestServices();
+        AppSettings settings = services.Settings.Current;
+        ThemeDefinition? matching = services.ThemeService.FindMatching(settings);
+        for (var day = new DateOnly(2026, 1, 1); day.Year <= 2028; day = day.AddDays(1))
+        {
+            string[] names = [.. HomePage.ChooseThemes(services, settings, day, matching).Select(t => t.Name)];
+            Assert.True(
+                names.Length == 7 && names.Distinct(StringComparer.CurrentCultureIgnoreCase).Count() == 7,
+                $"{day:yyyy-MM-dd}: {string.Join(" / ", names)}");
+        }
+    }, TimeSpan.FromMinutes(3));
+
+    [Fact]
+    public void HomeThemes_FillUpWithLaterHolidays_WhenTheCalendarUsesTheFillers() => ui.Run(() =>
+    {
+        // December 4, 2026: Christmas 1 today, then New Year, Classic Lights and Valentine's Day. Classic Lights is also one
+        // of the three fillers, so they alone reach only six themes; the next holiday after those is St. Patrick's Day.
+        using var services = new UiTestServices();
+        AppSettings settings = services.Settings.Current;
+        IReadOnlyList<ThemeDefinition> themes = HomePage.ChooseThemes(services, settings, new DateOnly(2026, 12, 4), services.ThemeService.FindMatching(settings));
+        Assert.Equal(
+            [
+                ShippedThemeNames.Christmas1, ShippedThemeNames.NewYear, ShippedThemeNames.ClassicLights, ShippedThemeNames.ValentinesDay,
+                ShippedThemeNames.ChristmasTwinkle, ShippedThemeNames.HolidayParty, ShippedThemeNames.StPatricksDay,
+            ],
+            themes.Select(t => t.Name));
+    });
+
+    [Fact]
     public void LoadingAThemeTurnsAutomaticThemesOffAndUndoRestores()
     {
         WithWindow(SettingsPageId.Themes, (services, window) =>

@@ -265,16 +265,13 @@ public partial class HomePage : UserControl, ISettingsPage, IDisposable
     }
 
     /// <summary>
-    /// The eight cards, de-duplicated, in this order: Automatic; the current theme; today's calendar theme; the next three
-    /// different calendar themes; Christmas 1; the two themes loaded most recently; then Classic Lights, Christmas
-    /// Twinkle and Holiday Party until there are eight (PRODUCT-SPEC 3.1).
+    /// The eight cards: Automatic, then the seven themes of <see cref="ChooseThemes"/> (PRODUCT-SPEC 3.1).
     /// </summary>
     private void BuildCards()
     {
         AppSettings settings = Services.Settings.Current;
         DateOnly today = DateOnly.FromDateTime(DateTime.Now);
-        CalendarSettings calendar = settings.Calendar with { Enabled = true };
-        CalendarResolution resolution = Services.Calendar.Resolve(calendar, today);
+        CalendarResolution resolution = Services.Calendar.Resolve(settings.Calendar with { Enabled = true }, today);
         ThemeDefinition? todays = Services.Themes.Find(resolution.ThemeName);
         string todayName = resolution.EntryId is { } entry ? Services.Calendar.GetDisplayName(entry) : resolution.ThemeName;
         var cards = new List<ThemeCardItem>
@@ -285,15 +282,10 @@ public partial class HomePage : UserControl, ISettingsPage, IDisposable
                 DateText = $"{todayName} today",
             },
         };
-        var names = new HashSet<string>(StringComparer.CurrentCultureIgnoreCase);
-        void Add(string? name)
-        {
-            if (cards.Count >= 8 || name is null || names.Contains(name) || Services.Themes.Find(name) is not { } theme)
-            {
-                return;
-            }
 
-            names.Add(theme.Name);
+        ThemeDefinition? matching = Services.ThemeService.FindMatching(settings);
+        foreach (ThemeDefinition theme in ChooseThemes(Services, settings, today, matching))
+        {
             cards.Add(new ThemeCardItem(theme.Name, theme, isAutomatic: false)
             {
                 Flash = ThemeActions.FlashOf(theme, settings),
@@ -301,20 +293,57 @@ public partial class HomePage : UserControl, ISettingsPage, IDisposable
             });
         }
 
-        ThemeDefinition? matching = Services.ThemeService.FindMatching(settings);
+        foreach (ThemeCardItem card in cards)
+        {
+            card.IsSelected = card.IsAutomatic
+                ? settings.Calendar.Enabled
+                : !settings.Calendar.Enabled && matching is not null && string.Equals(card.Name, matching.Name, StringComparison.CurrentCultureIgnoreCase);
+        }
+
+        Cards = cards;
+        ThemeCards.ItemsSource = cards;
+    }
+
+    /// <summary>
+    /// The seven theme cards after Automatic, de-duplicated, in this order: the current theme; today's calendar theme; the
+    /// next three different calendar themes; Christmas 1; the two themes loaded most recently; then Classic Lights,
+    /// Christmas Twinkle and Holiday Party, then the later calendar themes and then the other themes A-Z until there are
+    /// seven (PRODUCT-SPEC 3.1). Fewer only when there are fewer themes.
+    /// </summary>
+    /// <param name="services">The services (calendar and theme library).</param>
+    /// <param name="settings">The current settings.</param>
+    /// <param name="today">Today's date.</param>
+    /// <param name="matching">The theme that matches the current settings, or null.</param>
+    internal static IReadOnlyList<ThemeDefinition> ChooseThemes(IAppServices services, AppSettings settings, DateOnly today, ThemeDefinition? matching)
+    {
+        const int Count = 7;
+        CalendarSettings calendar = settings.Calendar with { Enabled = true };
+        var chosen = new List<ThemeDefinition>();
+        var names = new HashSet<string>(StringComparer.CurrentCultureIgnoreCase);
+        void Add(string? name)
+        {
+            if (chosen.Count >= Count || name is null || names.Contains(name) || services.Themes.Find(name) is not { } theme)
+            {
+                return;
+            }
+
+            names.Add(theme.Name);
+            chosen.Add(theme);
+        }
+
         Add(matching?.Name);
-        Add(resolution.ThemeName);
+        Add(services.Calendar.Resolve(calendar, today).ThemeName);
         DateOnly from = today;
         for (int i = 0, found = 0; i < 12 && found < 3; i++)
         {
-            if (Services.Calendar.GetNextChange(calendar, from) is not { } change)
+            if (services.Calendar.GetNextChange(calendar, from) is not { } change)
             {
                 break;
             }
 
-            int before = cards.Count;
+            int before = chosen.Count;
             Add(change.Resolution.ThemeName);
-            found += cards.Count > before ? 1 : 0;
+            found += chosen.Count > before ? 1 : 0;
             from = change.Date;
         }
 
@@ -327,15 +356,26 @@ public partial class HomePage : UserControl, ISettingsPage, IDisposable
         Add(ShippedThemeNames.ClassicLights);
         Add(ShippedThemeNames.ChristmasTwinkle);
         Add(ShippedThemeNames.HolidayParty);
-        foreach (ThemeCardItem card in cards)
+
+        // The calendar, Christmas 1 and the three themes above can overlap (Classic Lights fills the gaps between holidays),
+        // so on some dates they make fewer than seven different themes: then the later holidays fill up the row.
+        for (int i = 0; i < 24 && chosen.Count < Count; i++)
         {
-            card.IsSelected = card.IsAutomatic
-                ? settings.Calendar.Enabled
-                : !settings.Calendar.Enabled && matching is not null && string.Equals(card.Name, matching.Name, StringComparison.CurrentCultureIgnoreCase);
+            if (services.Calendar.GetNextChange(calendar, from) is not { } change)
+            {
+                break;
+            }
+
+            Add(change.Resolution.ThemeName);
+            from = change.Date;
         }
 
-        Cards = cards;
-        ThemeCards.ItemsSource = cards;
+        foreach (ThemeDefinition theme in services.Themes.Themes)
+        {
+            Add(theme.Name);
+        }
+
+        return chosen;
     }
 
     /// <summary>"Oct 1 - Oct 31" when a checked calendar entry uses the theme, else null.</summary>

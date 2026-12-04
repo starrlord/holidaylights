@@ -72,7 +72,7 @@ dotnet test HolidayLights.sln -c Release --filter "Category!=Live"
 
    | File | For |
    |---|---|
-   | `HolidayLights-6.0.1-Setup.exe` | everyone (about 65 MB): one file with the .NET runtime inside, so it works on any Windows 11 PC, offline, without administrator rights; it installs Holiday Lights or updates the installed version |
+   | `HolidayLights-6.0.1-Setup.exe` | everyone (about 65 MB): one file with the .NET runtime inside, so it works on any Windows 11 or Windows 10 (2004 or later) PC, offline, without administrator rights; it installs Holiday Lights or updates the installed version |
    | `SHA256SUMS.txt` | the SHA-256 of the setup, in `sha256sum` format |
 
    The text comes from `.github/release-notes-template.md`, followed by GitHub's list of changes since the previous

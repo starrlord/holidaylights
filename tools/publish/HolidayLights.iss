@@ -51,7 +51,8 @@ WizardSizePercent=100
 PrivilegesRequired=lowest
 ArchitecturesAllowed=x64compatible
 ArchitecturesInstallIn64BitMode=x64compatible
-MinVersion=10.0.22000
+; Windows 10 version 2004 (build 19041) and later, Windows 11 included.
+MinVersion=10.0.19041
 CreateAppDir=no
 Uninstallable=no
 DisableWelcomePage=yes

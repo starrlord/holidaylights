@@ -133,6 +133,15 @@ internal static unsafe partial class SaverNativeMethods
     [LibraryImport("dcomp.dll")]
     internal static partial uint DCompositionWaitForCompositorClock(uint count, [In] nint[] handles, uint timeoutMilliseconds);
 
+    /// <summary>Whether <c>dcomp.dll</c> exports <see cref="DCompositionWaitForCompositorClock"/> (Windows 11, not Windows 10).</summary>
+    internal static bool HasCompositorClock() =>
+        NativeLibrary.TryLoad("dcomp.dll", typeof(SaverNativeMethods).Assembly, DllImportSearchPath.System32, out nint module)
+        && NativeLibrary.TryGetExport(module, "DCompositionWaitForCompositorClock", out _);
+
+    /// <summary>Blocks until the desktop compositor's next present (the Windows 10 frame clock). Returns an HRESULT.</summary>
+    [LibraryImport("dwmapi.dll")]
+    internal static partial int DwmFlush();
+
     [LibraryImport("gdi32.dll")]
     internal static partial int SetDIBitsToDevice(
         nint hdc, int x, int y, uint width, uint height, int sourceX, int sourceY, uint startScan, uint scanLines,

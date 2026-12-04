@@ -43,7 +43,7 @@ public partial class WelcomeWindow : Window
     /// <summary>Segoe Fluent Icons Info (the InfoBar's informational glyph).</summary>
     private static readonly string InfoGlyph = char.ConvertFromUtf32(0xE946);
 
-    private static readonly System.Windows.Media.FontFamily SymbolFont = new("Segoe Fluent Icons");
+    private static readonly System.Windows.Media.FontFamily SymbolFont = new(Controls.Glyphs.FontFamilyName);
 
     private readonly IAppServices services;
     private readonly WelcomeVariant variant;

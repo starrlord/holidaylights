@@ -9,7 +9,7 @@ pwsh -NoProfile -File tools/publish/publish.ps1 [-Output <folder>] [-Configurati
 The script
 
 * runs `dotnet publish src/HolidayLights.App -c Release -r win-x64 --self-contained true`: the .NET runtime (with WPF) is
-  bundled, so Holiday Lights installs and starts on a stock Windows 11 PC without administrator rights and without
+  bundled, so Holiday Lights installs and starts on a stock Windows 11 or Windows 10 PC without administrator rights and without
   going online (PRODUCT-SPEC 6.10, 6.11; Windows does not include the .NET 10 Desktop Runtime, and that runtime installs
   per machine with administrator rights). The script checks that the runtime files are there and that
   `HolidayLights.runtimeconfig.json` asks for no shared framework. It is not a single-file build: the installed screen

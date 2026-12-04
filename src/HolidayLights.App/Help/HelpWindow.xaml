@@ -45,9 +45,9 @@
                 <RowDefinition Height="*" />
             </Grid.RowDefinitions>
             <StackPanel Orientation="Horizontal">
-                <Button Command="{x:Static NavigationCommands.BrowseBack}" Content="&#xE72B;" FontFamily="Segoe Fluent Icons"
+                <Button Command="{x:Static NavigationCommands.BrowseBack}" Content="&#xE72B;" FontFamily="Segoe Fluent Icons, Segoe MDL2 Assets"
                         AutomationProperties.Name="Back" ToolTip="Back (Alt+Left)" MinWidth="40" />
-                <Button Command="{x:Static NavigationCommands.BrowseForward}" Content="&#xE72A;" FontFamily="Segoe Fluent Icons" Margin="4,0,0,0"
+                <Button Command="{x:Static NavigationCommands.BrowseForward}" Content="&#xE72A;" FontFamily="Segoe Fluent Icons, Segoe MDL2 Assets" Margin="4,0,0,0"
                         AutomationProperties.Name="Forward" ToolTip="Forward (Alt+Right)" MinWidth="40" />
             </StackPanel>
             <FlowDocumentScrollViewer x:Name="TopicViewer" Grid.Row="1" Margin="0,8,0,0" IsToolBarVisible="False"

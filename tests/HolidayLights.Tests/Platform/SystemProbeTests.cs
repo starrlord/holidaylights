@@ -16,7 +16,7 @@ public sealed class SystemProbeTests
         try
         {
             Assert.Matches("^[A-Z]{2}$", info.RegionCode);
-            Assert.True(info.OsBuild >= 22621);
+            Assert.True(info.OsBuild >= 19041);
             Assert.False(string.IsNullOrWhiteSpace(info.UserDisplayName));
             _ = info.AnimationsEnabled;
             _ = info.HighContrast;

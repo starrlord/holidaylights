@@ -5,12 +5,12 @@
 **Animated holiday lights around every monitor of your Windows&nbsp;11&nbsp;PC.**<br>
 They glow, they flash, they dance to the music, they change with the seasons, and they stay behind your desktop icons where they belong.
 
-[**Download for Windows 11**](https://github.com/starrlord/holidaylights/releases/latest) &nbsp;·&nbsp;
+[**Download for Windows 11 and 10**](https://github.com/starrlord/holidaylights/releases/latest) &nbsp;·&nbsp;
 [See it in action](#why-youll-love-it) &nbsp;·&nbsp;
 [Take the tour](#take-the-tour) &nbsp;·&nbsp;
 [FAQ](#faq)
 
-![Windows 11, 64-bit](https://img.shields.io/badge/Windows%2011-64--bit-0078D4)
+![Windows 11 and 10, 64-bit](https://img.shields.io/badge/Windows%2011%20%7C%2010-64--bit-0078D4)
 ![Free and open source: MIT License](https://img.shields.io/badge/license-MIT-2EA043)
 ![Works offline](https://img.shields.io/badge/works-100%25%20offline-8957E5)
 ![1,554 bulbs](https://img.shields.io/badge/bulbs-1%2C554-D93F0B)
@@ -279,15 +279,17 @@ Make your own bulbs from GIF animations, give them flavors (alternative pictures
 2. Double-click it.
 
 Holiday Lights installs for you only, in `%LOCALAPPDATA%\Programs\HolidayLights`, so **no administrator rights** are
-needed. The setup includes everything Holiday Lights needs, so it works on any 64-bit Windows 11 PC, even offline. To
-update, run the newer setup the same way: it replaces the installed version and keeps your settings, themes, bulbs,
-songs and pictures. Each release lists the setup's SHA-256 checksum.
+needed. The setup includes everything Holiday Lights needs, so it works on any 64-bit Windows 11 or Windows 10 PC,
+even offline. To update, run the newer setup the same way: it replaces the installed version and keeps your settings,
+themes, bulbs, songs and pictures. Each release lists the setup's SHA-256 checksum.
 
 > [!NOTE]
 > Holiday Lights is not code-signed, so the first time you run the setup, Windows SmartScreen may say "Windows
 > protected your PC". Choose **More info**, then **Run anyway**.
 
-**System requirements:** 64-bit Windows 11. Holiday Lights works with any number of displays, at any scaling.
+**System requirements:** 64-bit Windows 11, or 64-bit Windows 10 version 2004 or later. Holiday Lights works with
+any number of displays, at any scaling. On Windows 10 the windows have a plain background instead of Mica, and the
+music has no Focus sessions to pause for (they are a Windows 11 feature).
 
 ## Quick start
 

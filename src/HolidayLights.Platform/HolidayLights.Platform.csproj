@@ -3,10 +3,10 @@
   <!-- Win32 interop and OS services: displays/DPI, wallpaper, hot keys, single instance + pipe, startup (Run value),
        .bul association, pause signals (full screen, lock, display, energy saver, focus), screen saver registration,
        holding folder + Recycle Bin, shell operations, system information. Legacy\ = 5.4 registry reader (core-settings).
-       WinRT projection (10.0.26100) for FocusSessionManager; runs on Windows 11 22H2 and later. -->
+       WinRT projection (10.0.26100) for FocusSessionManager (Windows 11 22H2+, skipped on older Windows); runs on Windows 10 2004 and later. -->
   <PropertyGroup>
     <TargetFramework>net10.0-windows10.0.26100.0</TargetFramework>
-    <SupportedOSPlatformVersion>10.0.22621.0</SupportedOSPlatformVersion>
+    <SupportedOSPlatformVersion>10.0.19041.0</SupportedOSPlatformVersion>
     <RootNamespace>HolidayLights.Platform</RootNamespace>
     <GenerateDocumentationFile>true</GenerateDocumentationFile>
   </PropertyGroup>

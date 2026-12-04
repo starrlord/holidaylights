@@ -3,13 +3,13 @@ Holiday Lights {{VERSION}} puts animated holiday lights around every monitor of 
 ## Download and install
 
 1. Download **[{{SETUP_EXE}}]({{REPOSITORY_URL}}/releases/download/{{TAG}}/{{SETUP_EXE}})**.
-2. Double-click it. Holiday Lights installs for you only, in `%LOCALAPPDATA%\Programs\HolidayLights`, so no administrator rights are needed. Everything it needs is inside, so it works on any Windows 11 PC, even offline.
+2. Double-click it. Holiday Lights installs for you only, in `%LOCALAPPDATA%\Programs\HolidayLights`, so no administrator rights are needed. Everything it needs is inside, so it works on any Windows 11 or Windows 10 PC, even offline.
 
 Already have Holiday Lights 6? Run the new setup the same way: it updates your installation and keeps your settings, themes, bulbs, songs and pictures. To remove Holiday Lights later, use **Settings > Apps > Installed apps**.
 
 Holiday Lights is not code-signed, so the first time you run the setup, Windows SmartScreen may say "Windows protected your PC". Choose **More info**, then **Run anyway**.
 
-Holiday Lights runs on 64-bit Windows 11. It works completely offline and never collects information about you.
+Holiday Lights runs on 64-bit Windows 11 and on 64-bit Windows 10 version 2004 or later. It works completely offline and never collects information about you.
 
 ## Checksums (SHA-256)
 

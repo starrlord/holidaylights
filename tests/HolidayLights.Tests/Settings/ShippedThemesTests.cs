@@ -11,8 +11,8 @@ namespace HolidayLights.Tests.Settings;
 /// <summary>The 23 shipped themes of PRODUCT-SPEC 7.2, including its build-time check of bulbs, songs, pictures and fonts.</summary>
 public sealed class ShippedThemesTests
 {
-    /// <summary>Fonts that ship with Windows 11 (the fonts the new themes may use).</summary>
-    private static readonly HashSet<string> Windows11Fonts = new(StringComparer.OrdinalIgnoreCase)
+    /// <summary>Fonts that ship with Windows 10 and Windows 11 (the fonts the new themes may use).</summary>
+    private static readonly HashSet<string> WindowsFonts = new(StringComparer.OrdinalIgnoreCase)
     {
         "Arial", "Arial Black", "Comic Sans MS", "Georgia", "Impact", "Segoe Script", "Segoe UI", "Times New Roman", "Verdana", "Ink Free",
     };
@@ -232,15 +232,15 @@ public sealed class ShippedThemesTests
     }
 
     [Fact]
-    public void Fonts_NewThemesUseWindows11Fonts_ClassicThemesHaveALookAlikeOrAreWindowsFonts()
+    public void Fonts_NewThemesUseWindowsFonts_ClassicThemesHaveALookAlikeOrAreWindowsFonts()
     {
         foreach (ThemeDefinition theme in ShippedThemes.All)
         {
             string family = theme.Saver!.Font!.Family;
-            bool windowsFont = Windows11Fonts.Contains(family);
+            bool windowsFont = WindowsFonts.Contains(family);
             if (theme.Shipped == ShippedThemeKind.New)
             {
-                Assert.True(windowsFont, $"{theme.Name}: {family} does not ship with Windows 11");
+                Assert.True(windowsFont, $"{theme.Name}: {family} does not ship with Windows 10 and 11");
             }
             else
             {

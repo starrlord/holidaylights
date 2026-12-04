@@ -161,6 +161,12 @@ public sealed class PauseSignalSource : IPauseSignalSource
 
     private FocusSessionManager? OpenFocusSessions()
     {
+        // Focus sessions arrived in Windows 11 22H2; older Windows (Windows 10) has no FocusSessionManager class at all.
+        if (!OperatingSystem.IsWindowsVersionAtLeast(10, 0, 22621))
+        {
+            return null;
+        }
+
         try
         {
             return FocusSessionManager.IsSupported ? FocusSessionManager.GetDefault() : null;
